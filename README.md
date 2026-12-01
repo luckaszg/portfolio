@@ -21,8 +21,8 @@ BS in Computer Science and Engineering, National University of Asunci√≥n (2014 ‚
 
 ## Skills
 
-- **Languages:** Python, TypeScript, JavaScript
-- **Frameworks:** React, Angular, Django, FastAPI
+- **Languages:** Python, TypeScript, JavaScript, Go
+- **Frameworks:** React, Angular, Django, FastAPI, Gin
 - **Databases:** PostgreSQL, MongoDB
 - **Other:** Docker, Git, REST, gRPC, GraphQL, WebSocket
 - **Spoken languages:** Spanish (native), English (C1)
