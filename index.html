@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Lucas Guerrero — Software Architect</title>
+<title>Lucas Guerrero — Software Engineer</title>
 <style>
   body {
     margin: 0;
@@ -17,20 +17,73 @@
   a { color: #0000ee; }
   a:hover { color: #551a8b; }
   h1 { margin: 0 0 4px; font-size: 22px; }
+  h2 { margin: 0 0 12px; font-size: 17px; }
   p { margin: 0 0 16px; }
   hr { border: 0; border-top: 1px solid #000; margin: 24px 0; }
+  .row { margin-top: 8px; }
+  .scroll { overflow-x: auto; }
+  table { border-collapse: collapse; font-size: 14px; }
+  th, td { border: 1px solid #000; padding: 4px 8px; text-align: left; vertical-align: top; }
+  th { background: #eee; }
+  .info td:first-child { font-weight: bold; }
+  .projects { width: 100%; min-width: 680px; }
+  footer { font-size: 13px; }
 </style>
 </head>
 <body>
 <main>
 
-  <h1>Lucas Guerrero</h1>
-  <div>Software Architect — backend / devops / infrastructure</div>
+  <header>
+    <h1>Lucas Guerrero</h1>
+    <div>Software Engineer — backend / full-stack</div>
+    <div class="row">
+      <a href="mailto:nlucas.guerrero@gmail.com">nlucas.guerrero@gmail.com</a> |
+      <a href="https://github.com/luckaszg">github</a> |
+      <a href="https://www.linkedin.com/in/nlgr/">linkedin</a> |
+      <a href="assets/lucas.guerrero.resume.pdf">view resume (pdf)</a>
+    </div>
+    <nav class="row">[ <a href="#about">about</a> ] [ <a href="#projects">projects</a> ]</nav>
+  </header>
 
   <hr>
 
-  <p>site under construction.</p>
-  <p>in the meantime: <a href="assets/lucas.guerrero.resume.pdf">view resume (pdf)</a></p>
+  <section id="about">
+    <h2>## about</h2>
+    <p>I build web applications and real-time data tools, mostly in Python, React and Go. I've worked on financial software, 3D visualization of robotics data and ERP systems. I care about performance, solid testing and systems that hold up in production.</p>
+    <div class="scroll">
+      <table class="info">
+        <tbody>
+          <tr><td>name</td><td>Lucas Guerrero</td></tr>
+          <tr><td>location</td><td>Asuncion, Paraguay (UTC-3), remote ok</td></tr>
+          <tr><td>experience</td><td>7+ years</td></tr>
+          <tr><td>focus</td><td>backend systems, real-time data, system architecture</td></tr>
+          <tr><td>languages</td><td>Spanish (native), English (c1)</td></tr>
+          <tr><td>status</td><td>open to opportunities</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <hr>
+
+  <section id="projects">
+    <h2>## projects</h2>
+    <div class="scroll">
+      <table class="projects">
+        <thead>
+          <tr><th>#</th><th>project</th><th>what i did</th><th>stack</th><th>year</th><th>link</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>01</td><td>gosilver</td><td>embedded key-value database: write-ahead log with crash recovery and a red-black tree memtable</td><td>go</td><td>2026</td><td><a href="https://github.com/luckaszg/gosilver">repo</a></td></tr>
+          <tr><td>02</td><td>goncurrenpy</td><td>live side-by-side heartbeat showing how Go goroutines and Python asyncio handle CPU load, streamed over SSE</td><td>go, gin, python, fastapi, docker</td><td>2026</td><td><a href="https://github.com/luckaszg/goncurrenpy">repo</a></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <hr>
+
+  <footer>last updated: 2026-12-01. plain html, no tracking.</footer>
 
 </main>
 </body>
