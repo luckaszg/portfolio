@@ -1,4 +1,4 @@
-# Porfolio
+# Portfolio
 
 My personal portfolio site, live at **[luckaszg.com](https://luckaszg.com)** (also [www.luckaszg.com](https://www.luckaszg.com)).
 
