@@ -4,6 +4,10 @@ My personal portfolio site, live at **[luckaszg.com](https://luckaszg.com)** (al
 
 I'm Lucas Guerrero, a software engineer based in Asunción, Paraguay, with 7 years of experience building web applications and real-time 3D visualization tools. I specialize in Python, React, Angular and system architecture, with a focus on performance, solid testing and scalable, production-ready systems.
 
+## A note on AI
+
+I believe in AI and use it in my day-to-day work (it has helped me a lot). Having said that, my personal projects are built without AI (apart from the UI), because my purpose with them is to learn backend related concepts.
+
 ## Experience
 
 **Software Engineer, Bluelight Consulting** (Aug 2025 – present, remote)
