@@ -6,7 +6,7 @@ I'm Lucas Guerrero, a software engineer based in Asunción, Paraguay, with 7 yea
 
 ## A note on AI
 
-I believe in AI and use it in my day-to-day work (it has helped me a lot). Having said that, my personal projects are built without AI (apart from the UI), because my purpose with them is to learn backend related concepts.
+I believe in AI and use it in my day-to-day work (it has helped me a lot). Having said that, my personal projects are built without AI (apart from the UI), because my purpose with them is to learn backend concepts in depth: databases, distributed systems, concurrency and algorithms.
 
 ## Experience
 
