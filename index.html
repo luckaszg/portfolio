@@ -16,6 +16,15 @@
   main { max-width: 920px; margin: 0 auto; padding: 32px 16px 48px; }
   a { color: #0000ee; }
   a:hover { color: #551a8b; }
+  .intro { display: flex; gap: 24px; align-items: center; }
+  .avatar { width: 140px; height: 140px; flex-shrink: 0; border: 1px solid #000; object-fit: cover; }
+  nav a { color: #b03a00; font-weight: bold; text-decoration: none; }
+  nav a:hover { color: #000; text-decoration: underline; }
+  .wip { display: inline-block; margin-left: 6px; padding: 0 5px; border: 1px solid #b03a00; color: #b03a00; font-size: 11px; line-height: 16px; text-transform: uppercase; vertical-align: 1px; }
+  @media (max-width: 560px) {
+    .intro { flex-direction: column; align-items: flex-start; gap: 16px; }
+    .avatar { width: 110px; height: 110px; }
+  }
   h1 { margin: 0 0 4px; font-size: 22px; }
   h2 { margin: 0 0 12px; font-size: 17px; }
   p { margin: 0 0 16px; }
@@ -33,7 +42,9 @@
 <body>
 <main>
 
-  <header>
+  <header class="intro">
+    <img class="avatar" src="assets/picture.png" alt="Lucas Guerrero" width="140" height="140">
+    <div>
     <h1>Lucas Guerrero</h1>
     <div>Software Engineer — backend / full-stack</div>
     <div class="row">
@@ -43,13 +54,14 @@
       <a href="assets/lucas.guerrero.resume.pdf">view resume (pdf)</a>
     </div>
     <nav class="row">[ <a href="#ai">ai</a> ] [ <a href="#about">about</a> ] [ <a href="#work">work</a> ] [ <a href="#projects">projects</a> ]</nav>
+    </div>
   </header>
 
   <hr>
 
   <section id="ai">
     <h2>## a note on ai</h2>
-    <p>I believe in AI and use it in my day-to-day work (it has helped me a lot). Having said that, my personal projects are built without AI (apart from the UI), because my purpose with them is to learn backend related concepts.</p>
+    <p>I believe in AI and use it in my day-to-day work (it has helped me a lot). Having said that, my personal projects are built without AI (apart from the UI), because my purpose with them is to learn backend concepts in depth: databases, distributed systems, concurrency and algorithms.</p>
   </section>
 
   <hr>
@@ -74,15 +86,15 @@
   <hr>
 
   <section id="work">
-    <h2>## work experience</h2>
+    <h2>## interesting company-related projects</h2>
     <div class="scroll">
       <table class="projects">
         <thead>
           <tr><th>company</th><th>project</th><th>what i did</th><th>stack</th><th>years</th></tr>
         </thead>
         <tbody>
-          <tr><td><a href="https://www.thirdwave.ai" target="_blank" rel="noopener noreferrer">third wave automation</a></td><td>3d robotics data viewer</td><td>built a 3D visualization platform for robotics datasets, processing data at 10 Hz</td><td>python, fastapi, react, deck.gl</td><td>2022–2025</td></tr>
-          <tr><td><a href="https://about.google" target="_blank" rel="noopener noreferrer">google</a> (sensors team)</td><td>sensor system</td><td>designed and built the full sensor system architecture: entity models, gRPC + protocol buffers APIs, spanner database and angular frontend</td><td>grpc, protobuf, spanner, angular</td><td>2022–2025</td></tr>
+          <tr><td><a href="https://www.thirdwave.ai" target="_blank" rel="noopener noreferrer">third wave automation</a></td><td>3d robotics data viewer</td><td>built a 3D visualization platform for robotics datasets, processing data at 10 Hz</td><td>python, fastapi, react, deck.gl</td><td>2022–2023</td></tr>
+          <tr><td><a href="https://about.google" target="_blank" rel="noopener noreferrer">google</a> (sensors team)</td><td>sensor system</td><td>designed and built the full sensor system architecture: entity models, gRPC + protocol buffers APIs, spanner database and angular frontend</td><td>grpc, protobuf, spanner, angular</td><td>2023–2024</td></tr>
         </tbody>
       </table>
     </div>
@@ -98,7 +110,7 @@
           <tr><th>project</th><th>what i did</th><th>stack</th><th>year</th><th>link</th></tr>
         </thead>
         <tbody>
-          <tr><td>gosilver</td><td>embedded key-value database: write-ahead log with crash recovery and a red-black tree memtable</td><td>go</td><td>2026</td><td><a href="https://github.com/luckaszg/gosilver" target="_blank" rel="noopener noreferrer">repository</a></td></tr>
+          <tr><td>gosilver<span class="wip">wip</span></td><td>embedded key-value database: write-ahead log with crash recovery and a red-black tree memtable</td><td>go</td><td>2026</td><td><a href="https://github.com/luckaszg/gosilver" target="_blank" rel="noopener noreferrer">repository</a></td></tr>
           <tr><td>goncurrenpy</td><td>live side-by-side heartbeat showing how Go goroutines and Python asyncio handle CPU load, streamed over SSE</td><td>go, gin, python, fastapi, docker</td><td>2026</td><td><a href="https://github.com/luckaszg/goncurrenpy" target="_blank" rel="noopener noreferrer">repository</a></td></tr>
         </tbody>
       </table>
@@ -107,7 +119,7 @@
 
   <hr>
 
-  <footer>last updated: 2026-12-02. plain html, no tracking.</footer>
+  <footer>last updated: 2026-12-05. plain html.</footer>
 
 </main>
 </body>
